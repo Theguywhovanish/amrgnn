@@ -1,0 +1,361 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+#   For a library or package, you might want to ignore these files since the code is
+#   intended to run in multiple environments; otherwise, check them in:
+# .python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# UV
+#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#uv.lock
+
+# poetry
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+#poetry.lock
+#poetry.toml
+
+# pdm
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
+#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control
+#pdm.lock
+#pdm.toml
+.pdm-python
+.pdm-build/
+
+# pixi
+#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.
+#pixi.lock
+#   Pixi creates a virtual environment in the .pixi directory, just like venv module creates one
+#   in the .venv directory. It is recommended not to include this directory in version control.
+.pixi
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+#  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
+#  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
+#  and can be added to the global gitignore or merged into this file.  For a more nuclear
+#  option (not recommended) you can uncomment the following to ignore the entire idea folder.
+#.idea/
+
+# Abstra
+# Abstra is an AI-powered process automation framework.
+# Ignore directories containing user credentials, local state, and settings.
+# Learn more at https://abstra.io/docs
+.abstra/
+
+# Visual Studio Code
+#  Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore 
+#  that can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
+#  and can be added to the global gitignore or merged into this file. However, if you prefer, 
+#  you could uncomment the following to ignore the entire vscode folder
+# .vscode/
+
+# Ruff stuff:
+.ruff_cache/
+
+# PyPI configuration file
+.pypirc
+
+# Cursor
+#  Cursor is an AI-powered code editor. `.cursorignore` specifies files/directories to
+#  exclude from AI features like autocomplete and code analysis. Recommended for sensitive data
+#  refer to https://docs.cursor.com/context/ignore-files
+.cursorignore
+.cursorindexingignore
+
+# Marimo
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+
+# Vscode
+.vscode/
+
+# Mac files
+*.DS_Store
+
+# ── Project-specific: large data & pipeline outputs ──────────────────────────
+
+# Raw genomic datasets (GBs of assemblies / reads)
+Dataset/
+
+# Bioinformatics pipeline intermediates & outputs (snippy, etc.)
+pipeline/
+
+# Unitig-caller outputs
+unitigs_out/
+
+# STRING protein-ID mapping dumps
+Kp_mapping_stringdb/
+
+# Pyseer GWAS results
+pyseer_results/
+
+# Per-antibiotic model checkpoints & result dumps
+output_model*/
+
+# Phenotype tables (can be large TSVs)
+phenotypes/
+
+# Snakemake runtime state
+.snakemake/
+preprocess/.snakemake/
+
+# ── General scratch / local-only ─────────────────────────────────────────────
+experiments/
+data/
+analysis/
+src/outputs/
+outputs/
+tmp/
+demo/
+
+# Extracted unitig lists & pyseer caller files (generated artifacts)
+unitig_list_*.txt
+unitig_caller*.pyseer
+
+# PDF / text dumps not part of the codebase
+*.pdf
+pdf_*.txt
+
+# Misc one-off scripts that aren't part of the package
+check_zenodo.py
+create_dummy_dist.py
+extract_unitig_list.py
+prepare_linezolid_ids.py
+prepare_pyseer_inputs.py
+run_all_pyseer.py
+run_convert_node_features.py
+run_full_pipeline.py
+run_unitig_caller.py
+run_univariate_pyseer.py
+summarize_results.py
+train_custom_model.py
+strain_list_kpn.txt
+strains.txt
+pyseer_enet_*.txt
+
+# Misc text dumps
+pdf_elastic.txt
+
+# Local settings and credentials
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.envrc.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.netrc
+.npmrc
+.secrets/
+secrets/
+secrets.local.*
+credentials.json
+service-account*.json
+/.task_prompt/
+/.github/modernize/.runtime/
+.idea/
+node_modules/
+.chart-data-*/
+
+# Downloaded databases, archives and raw sequence files
+/PATRICdb/
+# BV-BRC data folders at any depth and standalone table exports
+[Bb][Vv][Bb][Rr][Cc]/
+[Bb][Vv]-[Bb][Rr][Cc]/
+[Bb][Vv][Bb][Rr][Cc]_*.csv*
+[Bb][Vv][Bb][Rr][Cc]_*.tsv*
+/drug_smiles/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.fna
+*.fna.gz
+*.fa
+*.fa.gz
+*.fasta
+*.fasta.gz
+*.faa
+*.faa.gz
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.cram
+*.vcf
+*.vcf.gz
+
+# Model checkpoints and cached arrays
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.pkl
+*.joblib
+*.npy
+*.npz
+wandb/
+mlruns/
+
+# Generated runs and research exports. Keep source templates and docs visible.
+/scripts/laboratory_cv_fold_*_generated.py
+/scripts/laboratory_other_fold_*_generated.py
+/scripts/tetracycline_split_*_generated.py
+/docs/research_review/
+/*_comparison.png
+/GNN_vs_Baseline_*.png
+/assets/data_distribution_histogram.png
+
+# Machine-specific workbook helpers with absolute paths
+/build_paper_table2_amrgnn.mjs
+/build_results_workbook.mjs
+/edit_results_workbook_labels.mjs
+/scripts/collect_final_results.ps1
+/scripts/update_table2_esm2.ps1

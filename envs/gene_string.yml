@@ -1,0 +1,28 @@
+name: amr-gene-string
+channels:
+  - conda-forge
+  - bioconda
+  - pytorch
+dependencies:
+  - python=3.11
+  - numpy<2
+  - pandas=2.2
+  - scipy
+  - scikit-learn=1.4
+  - biopython
+  - prokka=1.14.6
+  - ncbi-amrfinderplus>=3.12
+  - abricate=1.0.1
+  - diamond>=2.1
+  - snippy=4.6
+  - unitig-caller
+  - pip
+  - pip:
+      - torch>=2.2,<2.3
+      - torch-geometric==2.4.0
+      - lightning==2.2.0
+      - torchmetrics
+      - hydra-core==1.3.2
+      - einops==0.7.0
+# Resolve on Linux, then persist conda list --explicit and pip freeze with run.
+# GPU wheels must match the target driver. Runtime doctor records the actual build.

@@ -1,0 +1,72 @@
+{
+  "data_map": "Dataset/Dataset/data_map.csv",
+  "genomes": "Dataset/Dataset/raw_data",
+  "output": "experiments/gene_string",
+  "seed": 222,
+  "protocol": "transductive",
+  "workers": 2,
+  "threads": 2,
+  "memory_gb": 6,
+  "timeout_seconds": 3600,
+  "labels": {
+    "task": "censored_log2_mic",
+    "source": "Actual MIC",
+    "provenance_reviewed": false,
+    "units": null,
+    "notes": "Dataset table has no units or assay provenance; review before experiments."
+  },
+  "tools": {
+    "prokka": "prokka",
+    "amrfinder": "amrfinder",
+    "abricate": "abricate",
+    "diamond": "diamond",
+    "snippy": "snippy",
+    "unitig_caller": "unitig-caller"
+  },
+  "databases": {
+    "amrfinder": null,
+    "abricate": null,
+    "abricate_amr": "ncbi",
+    "abricate_virulence": "vfdb"
+  },
+  "thresholds": {
+    "identity": 90,
+    "coverage": 90,
+    "string_identity": 90,
+    "string_query_coverage": 90,
+    "string_target_coverage": 90,
+    "string_score": 700,
+    "amrfinder_identity": -1,
+    "amrfinder_coverage": 0.9
+  },
+  "string": {
+    "organism": "272620",
+    "organism_name": "Klebsiella pneumoniae MGH78578",
+    "version": "12.0",
+    "network": "functional",
+    "directory": "data/string/272620.v12.0",
+    "taxonomy_url": "https://string-db.org/organism_overview.html",
+    "schema": null
+  },
+  "genomic": {
+    "features": null,
+    "adjacency_1": null,
+    "adjacency_2": null,
+    "provenance": null,
+    "reference": "data/reference/kp_reference.gbff",
+    "positions": "data/reference/kp_gene_positions.csv",
+    "unitigs": null,
+    "keep_proportion": 0.01,
+    "k": 7,
+    "contig_id": "NC_009648.1",
+    "unitig_provenance": null
+  },
+  "training": {
+    "epochs": 100,
+    "batch_size": 16,
+    "hidden": 64,
+    "dropout": 0.5,
+    "lr": 0.001,
+    "device": "auto"
+  }
+}

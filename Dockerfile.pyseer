@@ -1,0 +1,6 @@
+FROM mambaorg/micromamba:1.5.3
+USER root
+RUN apt-get update && apt-get install -y procps gawk && rm -rf /var/lib/apt/lists/*
+USER mambauser
+RUN micromamba install -y -n base -c conda-forge -c bioconda pyseer unitig-counter unitig-caller && micromamba clean --all --yes
+WORKDIR /workspace
